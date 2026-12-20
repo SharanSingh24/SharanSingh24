@@ -1,15 +1,15 @@
-# # 💫 Hi 👋, I'm Sharan Singh
+# # Hi , I'm Sharan Singh
 
 **A passionate Computer Science Student | AI/ML Enthusiast | Cloud & Full-Stack Developer from India 🇮🇳**
 
-- 🔭 **I'm currently working on:** AI/ML projects and exploring real-world applications of Generative AI.
-- 🌱 **I'm currently learning:** AWS Cloud, Python, Data Science, LangChain, LangGraph and Agentic AI.
-- 👯 **I'm looking to collaborate on:** AI/ML, Generative AI, Cloud Computing and Full-Stack Development projects.
-- 🤝 **I'm looking for help with:** Building scalable applications and improving my development skills through real-world projects.
-- 💬 **Ask me about:** Python, AI/ML, Generative AI, AWS Cloud and Data Science.
-- 📫 **How to reach me:** Through [GitHub](https://github.com/SharanSingh24) or [LinkedIn](https://www.linkedin.com/).
-- 😄 **Pronouns:** He/Him
-- ⚡ **Fun fact:** I love exploring new technologies and turning creative ideas into working projects!
+- **I'm currently working on:** AI/ML projects and exploring real-world applications of Generative AI.
+-  **I'm currently learning:** AWS Cloud, Python, Data Science, LangChain, LangGraph and Agentic AI.
+-  **I'm looking to collaborate on:** AI/ML, Generative AI, Cloud Computing and Full-Stack Development projects.
+-  **I'm looking for help with:** Building scalable applications and improving my development skills through real-world projects.
+-  **Ask me about:** Python, AI/ML, Generative AI, AWS Cloud and Data Science.
+-  **How to reach me:** Through [GitHub](https://github.com/SharanSingh24) or [LinkedIn](https://www.linkedin.com/).
+-  **Pronouns:** He/Him
+-  **Fun fact:** I love exploring new technologies and turning creative ideas into working projects!
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/shar_ansingh24) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shar_ansingh24) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sharan-singh-94606a353?utm_source=share_via&utm_content=profile&utm_medium=member_ios) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Sharan Singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sharanthesingh24@gmail.com)
