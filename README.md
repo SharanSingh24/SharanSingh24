@@ -1,4 +1,4 @@
-# # Hi , I'm Sharan Singh
+# Hi , I'm Sharan Singh
 
 **A passionate Computer Science Student | AI/ML Enthusiast | Cloud & Full-Stack Developer from India 🇮🇳**
 
